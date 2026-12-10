@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3a53">
+<title>Marée &amp; Pêche</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <main id="screens">
+    <section class="screen" id="scr-port" data-tab="port"></section>
+    <section class="screen" id="scr-carte" data-tab="carte">
+      <div id="map"></div>
+      <div class="map-top">
+        <button class="pill dark" id="mapPort" type="button"></button>
+        <div class="chips" id="layerChips"></div>
+      </div>
+      <div class="pointcard" id="pointCard" hidden></div>
+      <div class="sheet" id="mapSheet"></div>
+    </section>
+    <section class="screen" id="scr-maree" data-tab="maree"></section>
+    <section class="screen" id="scr-session" data-tab="session"></section>
+  </main>
+  <nav id="nav" aria-label="Navigation">
+    <button type="button" data-go="port"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 11h8"/></svg><span>Port</span></button>
+    <button type="button" data-go="carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg><span>Carte</span></button>
+    <button type="button" data-go="maree"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c3 0 3-6 6-6s3 6 6 6 3-6 6-6M2 20h20"/></svg><span>Marée</span></button>
+    <button type="button" data-go="session"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c4-6 10-6 14 0-4 6-10 6-14 0zM17 12l4-3v6z"/><circle cx="8" cy="11" r="1"/></svg><span>Session</span></button>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dlg"></dialog>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

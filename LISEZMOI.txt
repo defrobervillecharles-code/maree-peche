@@ -1,0 +1,22 @@
+MARÉE & PÊCHE — mise en ligne et installation sur Android
+
+1. Mettre l'appli en ligne (gratuit, une seule fois, depuis un ordinateur)
+   - Crée un compte gratuit sur https://github.com
+   - Clique sur « New repository », nomme-le maree-peche, coche « Public », puis « Create repository ».
+   - Clique sur « uploading an existing file » et glisse TOUT le contenu de ce dossier
+     (index.html, app.js, app.css, sw.js, manifest.webmanifest et le dossier icons). Valide avec « Commit changes ».
+   - Va dans Settings > Pages. Dans « Branch », choisis main et / (root), puis Save.
+   - Après 1 à 2 minutes, l'adresse s'affiche : https://TON-PSEUDO.github.io/maree-peche/
+
+2. Installer sur le Galaxy S23
+   - Ouvre cette adresse dans Chrome.
+   - Menu ⋮ > « Ajouter à l'écran d'accueil » > « Installer ».
+   - L'icône Marée & Pêche apparaît avec tes autres applis.
+
+3. Mises à jour
+   - Les marées sont calculées dans le téléphone, sans internet.
+   - La météo, les vagues et le vent se mettent à jour tout seuls dès que tu ouvres l'appli (toutes les 30 minutes au plus).
+   - Les fonds de carte déjà consultés restent disponibles hors réseau.
+   - Pour une nouvelle version de l'appli, remplace les fichiers sur GitHub : le téléphone la récupère tout seul.
+
+Outil d'aide à la préparation : il ne remplace ni une carte marine officielle, ni l'annuaire des marées, ni le bulletin météo marine.
